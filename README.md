@@ -1,4 +1,28 @@
 
+# Hi, I'm Om Wasankar 👋
+
+### PPC Engineer | Power BI | Data Analytics | Manufacturing Analytics
+
+Welcome to my professional portfolio!
+
+I am a Production Planning & Control (PPC) Engineer with an interest in Data Analytics, Business Intelligence, and Manufacturing Operations.
+
+I have completed the Microsoft Power BI Professional Certificate (8-course series) on Coursera and developed hands-on skills in data preparation, data transformation, data modeling, DAX, and interactive dashboard development.
+
+
+### Technical Skills
+- Microsoft Power BI
+- Power Query
+- DAX
+- Advanced Excel
+- SAP S/4HANA
+- Data Analytics
+- Manufacturing KPI Analysis
+
+### Career Interests
+Manufacturing Analytics | Production Planning | Business Intelligence | Data-Driven Decision Making
+
+
 # Power BI Certifications Portfolio
 
 Welcome to my Microsoft Power BI learning and certification portfolio.
