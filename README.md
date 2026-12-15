@@ -11,7 +11,7 @@ I have successfully completed the Microsoft Power BI Professional Certificate pr
 
 - Issuing Platform: Coursera
 - Program: 8-Course Series
-- Certificate: [View Professional Certificate](ADD_LINK_HERE)
+- Certificate: [[View Professional Certificate](https://coursera.org/share/b44a6353fc5c7908f1370bffcbbef948)
 
 ## Individual Course Certificates
 
