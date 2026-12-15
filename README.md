@@ -25,7 +25,7 @@ I have successfully completed the Microsoft Power BI Professional Certificate pr
 8. Microsoft PL-300 Exam Preparation and Practice – [View Certificate](https://coursera.org/share/4de2006121b91d54fd8508739f403e08)
 ## Digital Badges
 
-- (https://www.credly.com/badges/1e8279b6-6b18-4265-9ad3-f81cee57f663/public_url)
+- [View Microsoft Power BI Digital Badge](https://www.credly.com/badges/1e8279b6-6b18-4265-9ad3-f81cee57f663/public_url)
 
 
 ## Skills
